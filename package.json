@@ -1,0 +1,10 @@
+{
+  "name": "pi-agent-sandbox",
+  "version": "1.0.0",
+  "description": "Sandbox project with a /version endpoint",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node server.test.js"
+  }
+}
