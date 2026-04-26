@@ -1,0 +1,16 @@
+{
+  "name": "pi-agent-sandbox",
+  "version": "1.0.0",
+  "description": "Sandbox app with /healthz endpoint",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}
